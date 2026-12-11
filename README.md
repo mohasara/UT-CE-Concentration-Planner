@@ -1,6 +1,6 @@
 # UT Computer Engineering Concentration & Elective Planner
 
-[![Live App](https://img.shields.io/badge/Launch_Live_App-GitHub_Pages-4f46e5?style=for-the-badge&logo=github)](https://mohasara.github.io/ut-ce-concentration-planner/)
+[![Live App](https://img.shields.io/badge/Launch_Live_App-GitHub_Pages-4f46e5?style=for-the-badge&logo=github)](https://mohasara.github.io/UT-CE-Concentration-Planner/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](https://www.gnu.org/licenses/gpl-3.0)
 
 An interactive, single-file web application designed for **University of Tehran (UT) Computer Engineering** undergraduate students to explore specialization tracks (concentrations), inspect course details and offering history, compare track overlaps, and plan semesters 6–8.
@@ -13,7 +13,7 @@ An interactive, single-file web application designed for **University of Tehran 
 
 Click the link below to open and use the tool directly in your browser:
 
-👉 **[Open UT CE Concentration Planner](https://mohasara.github.io/ut-ce-concentration-planner/)**
+👉 **[Open UT CE Concentration Planner](https://mohasara.github.io/UT-CE-Concentration-Planner/)**
 
 ### Privacy & Auto-Save
 - All changes (checklist statuses, selected courses, target concentration, and semester assignments) are **automatically saved in your browser's `localStorage`**.
